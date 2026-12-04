@@ -1,0 +1,29 @@
+name: KitchenOS Play Store assets
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'index.html'
+      - 'scripts/generate-store-assets.mjs'
+      - 'package.json'
+      - '.github/workflows/store-assets.yml'
+
+jobs:
+  assets:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm install
+      - run: npx playwright install --with-deps chromium
+      - run: npm run store:assets
+      - uses: actions/upload-artifact@v4
+        with:
+          name: kitchenos-play-store-assets
+          path: store-assets/
+          if-no-files-found: error
