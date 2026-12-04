@@ -19,7 +19,9 @@ Current features
 - Currency display formatting (NOT live currency conversion)
 - JSON export/import backup including saved events
 - PWA install metadata and basic offline shell
-- Android Capacitor project configuration and automated build workflow
+- Android Capacitor project configuration targeting API 36 and automated APK/AAB build workflow
+- Generated Play Store icon, feature graphic and phone screenshots
+- Draft Play Store listing and in-app privacy policy
 - In-app privacy policy page
 - Google Play listing draft and generated store graphics/screenshots
 
@@ -28,6 +30,8 @@ Publish / update
 2. Confirm GitHub Pages is enabled in Settings > Pages and uses the main branch / root folder.
 3. Wait for the Pages deployment to complete, then open the published URL.
 4. On Android Chrome, use the browser menu > Install app or Add to Home screen when offered.
+5. Android build and store graphics workflows are available under GitHub > Actions.
+6. The Android workflow produces a debug APK and a release AAB. Without the owner's upload-key secrets, the AAB is unsigned and cannot be submitted to Google Play.
 
 IMPORTANT — HONEST PRODUCT STATUS
 This is a front-end MVP, not a production SaaS product.
@@ -41,7 +45,7 @@ Not included yet
 - Supplier purchasing, invoices, barcode scanning, waste and stock movement ledger
 - Real-time exchange rates, tax/accounting integrations
 - AI services, payment processing, subscriptions or billing
-- Native Android Play Store package
+- Signed release AAB (requires the owner's private upload keystore and Google Play Console account)
 
 Do not store confidential customer, employee, financial or business data in this MVP.
 Validate ingredient units and calculations against your own kitchen standards before
