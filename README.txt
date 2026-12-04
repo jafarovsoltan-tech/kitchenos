@@ -32,6 +32,7 @@ Publish / update
 4. On Android Chrome, use the browser menu > Install app or Add to Home screen when offered.
 5. Android build and store graphics workflows are available under GitHub > Actions.
 6. The Android workflow produces a debug APK and a release AAB. Without the owner's upload-key secrets, the AAB is unsigned and cannot be submitted to Google Play.
+7. See ANDROID_SIGNING_GUIDE.md and PLAY_CONSOLE_CHECKLIST.md for owner-only publication steps.
 
 IMPORTANT — HONEST PRODUCT STATUS
 This is a front-end MVP, not a production SaaS product.
