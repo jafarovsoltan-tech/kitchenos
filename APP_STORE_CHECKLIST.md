@@ -6,6 +6,7 @@
 - Version: 3.2.0
 - Platform: iOS via Capacitor
 - Category suggestion: Business
+- Public support email: jafarovsoltan@gmail.com
 
 ## Current iOS build status
 The repository includes an automated macOS/Xcode workflow that creates the Capacitor iOS project, builds a simulator app, and creates an unsigned iOS archive.
@@ -13,7 +14,7 @@ The archive is a technical build artifact only. It is NOT a signed App Store IPA
 
 ## Owner actions required before distribution
 1. Enroll in the Apple Developer Program (currently USD $99/year; local pricing/tax may vary).
-2. Confirm the legal seller name and public support contact details.
+2. Confirm the legal seller name and public publisher contact details; verify the support mailbox is monitored.
 3. Confirm the bundle identifier com.kitchenos.app before registering it in Apple Developer.
 4. Create the app record in App Store Connect.
 5. Use Xcode on a Mac with the owner's Apple Developer team to configure signing, provisioning and capabilities.
@@ -49,7 +50,8 @@ IMPORTANT: This version stores information locally on the device. It does not pr
 kitchen,chef,recipe costing,food cost,inventory,stock,menu,catering,restaurant,event planning
 
 ## Privacy and review
-- Publish the privacy policy at a stable HTTPS URL and include a monitored support email.
+- Privacy policy URL (after Pages deployment): https://jafarovsoltan-tech.github.io/kitchenos/privacy.html
+- Support email: jafarovsoltan@gmail.com
 - App Privacy answers must match the final binary and all included SDKs.
 - Provide a working support URL and contact details.
 - Do not claim cloud sync, analytics, AI, accounts or payments unless they are actually implemented.
