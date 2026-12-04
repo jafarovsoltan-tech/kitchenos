@@ -1,32 +1,45 @@
-KITCHENOS 2.1 — STARTER PACKAGE
+KITCHENOS 3.0 — LOCAL-FIRST KITCHEN MANAGEMENT MVP
 
-Files:
-- index.html: responsive web app
-- manifest.webmanifest: PWA install metadata
-- sw.js: basic offline cache
-- icon.svg: app icon
+Current files
+- index.html: responsive kitchen management web app
+- manifest.webmanifest: install metadata for supported browsers
+- sw.js: offline application shell cache
+- icon.svg: application icon
 
-Publish:
-1. In your GitHub repository, open index.html.
-2. Use the pencil/Edit button, replace its entire contents with this package's index.html, then Commit changes.
-3. Upload manifest.webmanifest, sw.js and icon.svg to the repository root using Add file > Upload files.
-4. Wait for GitHub Pages to deploy and refresh the site.
-
-Features:
-- Ingredient-by-ingredient recipe costing
-- Portion cost, gross profit and food-cost %
-- Event quantity calculator with prep allowance
-- Inventory with stock value
+Current features
+- Recipe costing by ingredient, batch and portion
+- Recipe food-cost percentage and gross profit estimate
+- Recipe editing and deletion
+- Event quantity calculator with preparation allowance
+- Inventory quantity and stock valuation
 - Menu profitability overview
-- English, Azerbaijani, Turkish and Russian interface labels
-- Currency display selection (display formatting only; no live FX conversion)
+- Azerbaijani, English, Turkish and Russian interface labels
+- Currency display formatting (NOT live currency conversion)
 - JSON export/import backup
-- PWA manifest and service worker
+- PWA install metadata and basic offline shell
 
-IMPORTANT LIMITATIONS:
-This is a front-end MVP. It stores information only in the current browser/device.
-No cloud database, authentication, multi-user access, AI API, payment processing,
-subscription management, accounting/tax compliance, or Play Store Android package.
-Do not use it for confidential production data yet. Currency selection changes
-display formatting only; it does not convert exchange rates. Validate calculations
-and units before commercial use.
+Publish / update
+1. Open the repository: https://github.com/jafarovsoltan-tech/kitchenos
+2. Confirm GitHub Pages is enabled in Settings > Pages and uses the main branch / root folder.
+3. Wait for the Pages deployment to complete, then open the published URL.
+4. On Android Chrome, use the browser menu > Install app or Add to Home screen when offered.
+
+IMPORTANT — HONEST PRODUCT STATUS
+This is a front-end MVP, not a production SaaS product.
+Data is stored locally in the browser on the current device. Clearing browser data,
+changing devices, or browser storage restrictions can make data unavailable.
+JSON backups should be exported regularly and stored safely.
+
+Not included yet
+- Secure user accounts, cloud database, cross-device synchronization
+- Multi-restaurant / multi-user permissions and audit history
+- Supplier purchasing, invoices, barcode scanning, waste and stock movement ledger
+- Real-time exchange rates, tax/accounting integrations
+- AI services, payment processing, subscriptions or billing
+- Native Android Play Store package
+
+Do not store confidential customer, employee, financial or business data in this MVP.
+Validate ingredient units and calculations against your own kitchen standards before
+using figures for purchasing or commercial decisions. A production launch requires
+backend architecture, security review, automated tests, privacy terms and operational
+monitoring.
