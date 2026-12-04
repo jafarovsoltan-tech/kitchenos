@@ -1,4 +1,4 @@
-KITCHENOS 3.0 — LOCAL-FIRST KITCHEN MANAGEMENT MVP
+KITCHENOS 3.1 — LOCAL-FIRST KITCHEN MANAGEMENT MVP
 
 Current files
 - index.html: responsive kitchen management web app
@@ -11,11 +11,13 @@ Current features
 - Recipe food-cost percentage and gross profit estimate
 - Recipe editing and deletion
 - Event quantity calculator with preparation allowance
+- Saved event plans with date, guest count and required quantity
 - Inventory quantity and stock valuation
+- Inventory product editing and confirmed deletion
 - Menu profitability overview
 - Azerbaijani, English, Turkish and Russian interface labels
 - Currency display formatting (NOT live currency conversion)
-- JSON export/import backup
+- JSON export/import backup including saved events
 - PWA install metadata and basic offline shell
 
 Publish / update
