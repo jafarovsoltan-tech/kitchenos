@@ -1,0 +1,17 @@
+{
+  "appId": "com.kitchenos.app",
+  "appName": "KitchenOS",
+  "webDir": "www",
+  "backgroundColor": "#0b1220",
+  "android": {
+    "allowMixedContent": false,
+    "captureInput": false,
+    "webContentsDebuggingEnabled": false
+  },
+  "plugins": {
+    "SplashScreen": {
+      "launchShowDuration": 0,
+      "backgroundColor": "#0b1220"
+    }
+  }
+}
