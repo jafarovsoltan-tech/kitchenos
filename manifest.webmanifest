@@ -1,0 +1,17 @@
+{
+  "name": "KitchenOS \u2014 Kitchen Intelligence",
+  "short_name": "KitchenOS",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0b1220",
+  "theme_color": "#101a2b",
+  "description": "Recipe costing, inventory, event planning and menu profitability.",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
