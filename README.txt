@@ -1,4 +1,4 @@
-KITCHENOS 3.1 — LOCAL-FIRST KITCHEN MANAGEMENT MVP
+KITCHENOS 3.2 — ANDROID / PLAY STORE PREPARATION
 
 Current files
 - index.html: responsive kitchen management web app
@@ -19,6 +19,9 @@ Current features
 - Currency display formatting (NOT live currency conversion)
 - JSON export/import backup including saved events
 - PWA install metadata and basic offline shell
+- Android Capacitor project configuration and automated build workflow
+- In-app privacy policy page
+- Google Play listing draft and generated store graphics/screenshots
 
 Publish / update
 1. Open the repository: https://github.com/jafarovsoltan-tech/kitchenos
