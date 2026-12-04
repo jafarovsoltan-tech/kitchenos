@@ -25,7 +25,7 @@ const featureSvg = [
 '<g transform="translate(700 130)"><rect width="250" height="270" rx="24" fill="#131f31" stroke="#2c4059" stroke-width="3"/><rect x="24" y="26" width="202" height="52" rx="12" fill="#1a2a40"/><rect x="42" y="44" width="90" height="12" rx="6" fill="#43d6a0"/><rect x="24" y="100" width="92" height="70" rx="12" fill="#1a2a40"/><rect x="134" y="100" width="92" height="70" rx="12" fill="#1a2a40"/><rect x="40" y="120" width="60" height="10" rx="5" fill="#77aaff"/><rect x="150" y="120" width="58" height="10" rx="5" fill="#43d6a0"/><rect x="24" y="192" width="202" height="50" rx="12" fill="#12382f"/><path d="M48 220l22-13 22 7 26-21 26 8 24-18 32 8" fill="none" stroke="#43d6a0" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></g></svg>'
 ].join("");
 await sharp(Buffer.from(iconSvg)).png().toFile(resolve(out, "play-icon-512.png"));
-await sharp(Buffer.from(featureSvg)).png().toFile(resolve(out, "feature-graphic-1024x500.png"));
+await sharp(Buffer.from(featureSvg)).removeAlpha().png().toFile(resolve(out, "feature-graphic-1024x500.png"));
 
 const mime = { ".html":"text/html", ".webmanifest":"application/manifest+json", ".svg":"image/svg+xml", ".js":"text/javascript", ".css":"text/css" };
 const server = createServer(async (req, res) => {
@@ -61,11 +61,12 @@ try {
     ]));
   });
   await page.goto("http://127.0.0.1:4173/index.html", { waitUntil: "networkidle" });
-  await page.screenshot({ path: resolve(out, "phone-dashboard.png") });
+  const capture = async name => sharp(await page.screenshot()).removeAlpha().png().toFile(resolve(out, name));
+  await capture("phone-dashboard.png");
   for (const [tab, name] of [["recipes","phone-recipes.png"],["stock","phone-inventory.png"],["events","phone-events.png"]]) {
     await page.locator('button[data-tab="' + tab + '"]').click();
     await page.waitForTimeout(250);
-    await page.screenshot({ path: resolve(out, name) });
+    await capture(name);
   }
 } finally {
   await browser.close();
