@@ -15,12 +15,13 @@ This checklist is a preparation aid, not a declaration submitted to Google. The 
 - Feature graphic: 1024 × 500 PNG
 - Phone screenshots: 4 portrait screenshots generated from the app
 - Short and full descriptions: PLAY_STORE_LISTING.md
+- Public support email: jafarovsoltan@gmail.com
 
 ## Privacy and data safety — verify before submitting
 The current build stores kitchen records only in local app/browser storage. It has no user account, cloud sync, advertising or analytics SDK and does not send entered recipes, inventory or event records to a KitchenOS backend.
 If that remains true in the uploaded build, review whether the Data safety form can be completed as “no data collected” and “no data shared”. Do not rely on this draft if new SDKs, cloud services or data transfers are added.
-- Publish the privacy policy at a stable HTTPS URL.
-- Add a real, monitored support email and publisher contact details to the policy and store listing.
+- Privacy policy URL (after Pages deployment): https://jafarovsoltan-tech.github.io/kitchenos/privacy.html
+- Support contact: jafarovsoltan@gmail.com
 - Ensure privacy policy wording exactly matches the final binary and Play Data safety answers.
 
 ## Other Play Console declarations
@@ -45,6 +46,6 @@ If that remains true in the uploaded build, review whether the Data safety form 
 
 ## Still requiring the owner
 - Google Play Console account and identity verification.
-- Confirmed public support email and publisher details.
+- Verify the public support email and provide legal publisher details where requested.
 - Upload keystore generation, secure backup and GitHub secrets.
 - Closed testing participants and final production release approval.
