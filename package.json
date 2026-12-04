@@ -9,7 +9,9 @@
     "android:add": "npm run prepare:web && cap add android",
     "android:sync": "npm run prepare:web && cap sync android",
     "store:assets": "node scripts/generate-store-assets.mjs",
-    "native:assets": "node scripts/generate-native-assets.mjs && capacitor-assets generate --android"
+    "native:assets": "node scripts/generate-native-assets.mjs && capacitor-assets generate --android --ios",
+    "ios:add": "npm run prepare:web && cap add ios",
+    "ios:sync": "npm run prepare:web && cap sync ios"
   },
   "dependencies": {
     "@capacitor/android": "^8.0.0",
