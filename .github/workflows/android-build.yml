@@ -36,6 +36,18 @@ jobs:
           npx cap add android
           sed -i 's/targetSdkVersion = [0-9]*/targetSdkVersion = 36/' android/variables.gradle
           sed -i 's/compileSdkVersion = [0-9]*/compileSdkVersion = 36/' android/variables.gradle
+          sed -i 's/versionName "[^"]*"/versionName "3.2.0"/' android/app/build.gradle
+          python3 - <<'PY'
+          from pathlib import Path
+          import re
+          p = Path("android/app/src/main/AndroidManifest.xml")
+          s = p.read_text()
+          if 'android:allowBackup=' in s:
+              s = re.sub(r'android:allowBackup="[^"]*"', 'android:allowBackup="false"', s)
+          else:
+              s = s.replace('<application', '<application android:allowBackup="false"', 1)
+          p.write_text(s)
+          PY
       - name: Configure owner upload signing key when supplied
         env:
           ANDROID_KEYSTORE_BASE64: ${{ secrets.ANDROID_KEYSTORE_BASE64 }}
